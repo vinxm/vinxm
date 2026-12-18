@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hola, soy Vinx 👋
 
-<!--
-**vinxm/vinxm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programador web freelance en **Barcelona**. Desarrollo aplicaciones y webs a medida desde 1999, para empresas, clientes finales y agencias.
 
-Here are some ideas to get you started:
+**Lo que hago**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Aplicaciones web a medida
+- Webs y tiendas online a medida
+- Hosting, dominios y correo
+- Mantenimiento y evolución de webs
+- Revisión de webs hechas con IA
+
+**IA sí, pero con criterio.** Trabajo con IA y lo digo abiertamente: la uso para ir más rápido, pero las decisiones son mías y reviso y pruebo todo lo importante, sobre todo la seguridad.
+
+Casi todo mi código es de clientes o de proyectos propios y no es público, por eso este perfil tiene pocos repositorios.
+
+🌐 **Web:** [www.vinx.info](https://www.vinx.info) · 📩 **Contacto:** [www.vinx.info/es/contacto](https://www.vinx.info/es/contacto)
+
+---
+
+*In English: freelance web developer in Barcelona, building custom web applications and websites since 1999. More at [www.vinx.info](https://www.vinx.info/en/).*
